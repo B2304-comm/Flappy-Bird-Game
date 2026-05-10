@@ -4,12 +4,12 @@ A recreation of the classic Flappy Bird game built with C++ and SFML (Simple and
 
 ## Overview
 
-This is a fun, interactive Flappy Bird game where you control a bird to navigate through gaps between pipes while avoiding obstacles like cars. The game features a scoring system and high score tracking.
+This is a fun, interactive Flappy Bird game where you control a bird to navigate through gaps between pipes while avoiding obstacles. The game features a scoring system and high score tracking.
 
 ## Features
 
 - 🐦 Smooth bird physics and controls
-- 🎮 Challenging obstacle courses (pipes and cars)
+- 🎮 Challenging obstacle courses with pipes
 - 📊 Score tracking system
 - 🏆 High score persistence (saved to file)
 - 🎨 Custom sprite assets
@@ -52,9 +52,9 @@ FlappyBird.exe  # On Windows
 ## How to Play
 
 - **Spacebar** - Make the bird jump/flap
-- **Avoid** - Pipes and cars that come from the right
-- **Score** - Points are awarded for each obstacle successfully passed
-- **Game Over** - Collision with any obstacle or screen boundaries
+- **Avoid** - Pipes that come from the right
+- **Score** - Points are awarded for each pipe successfully passed
+- **Game Over** - Collision with any pipe or screen boundaries
 
 ## Controls
 
