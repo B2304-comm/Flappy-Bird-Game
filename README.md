@@ -1,137 +1,63 @@
 # Flappy Bird Game
 
-A recreation of the classic Flappy Bird game built with C++ and SFML (Simple and Fast Multimedia Library).
-
-## Overview
-
-This is a fun, interactive Flappy Bird game where you control a bird to navigate through gaps between pipes while avoiding obstacles. The game features a scoring system and high score tracking.
+A C++ recreation of Flappy Bird built with SFML and CMake. The game includes player movement, obstacle collision, scoring, and persistent high score tracking.
 
 ## Features
 
-- 🐦 Smooth bird physics and controls
-- 🎮 Challenging obstacle courses with pipes
-- 📊 Score tracking system
-- 🏆 High score persistence (saved to file)
-- 🎨 Custom sprite assets
-- 💪 Responsive gameplay mechanics
+- Smooth jump/flap controls
+- Moving obstacles with collision detection
+- Score and high score tracking
+- Custom sprite assets
+- CMake-based build setup
+- SFML dependency fetched during configuration
 
 ## Requirements
 
-- **CMake** 3.10 or higher
-- **C++17** compiler
-- **SFML** library (automatically downloaded via CMake)
-- **Windows**, **macOS**, or **Linux**
+- CMake 3.10 or newer
+- C++17 compiler
+- Internet connection during first configure step so CMake can fetch SFML
 
-## Building the Project
-
-### Prerequisites
-
-1. Install CMake from [cmake.org](https://cmake.org/download/)
-2. Install a C++ compiler (Visual Studio, GCC, or Clang)
-
-### Build Instructions
+## Build and Run
 
 ```bash
-# Clone the repository
 git clone https://github.com/B2304-comm/Flappy-Bird-Game.git
 cd Flappy-Bird-Game
-
-# Create build directory
-mkdir build
-cd build
-
-# Configure and build
-cmake ..
-cmake --build .
-
-# Run the game
-./FlappyBird  # On Linux/macOS
-FlappyBird.exe  # On Windows
+cmake -S . -B build
+cmake --build build
 ```
 
-## How to Play
+Run the generated executable from the `build/` folder.
 
-- **Spacebar** - Make the bird jump/flap
-- **Avoid** - Pipes that come from the right
-- **Score** - Points are awarded for each pipe successfully passed
-- **Game Over** - Collision with any pipe or screen boundaries
+On Windows, the executable is typically:
+
+```powershell
+.\build\FlappyBird.exe
+```
 
 ## Controls
 
 | Key | Action |
-|-----|--------|
-| `Spacebar` | Jump/Flap |
-| `Close Window` | Quit Game |
+| --- | --- |
+| Spacebar | Jump / flap |
+| Close window | Quit game |
 
 ## Project Structure
 
+```text
+.
+|-- Assets/             # Game sprites and visual assets
+|-- src/                # C++ source files
+|-- CMakeLists.txt      # Build configuration
+|-- highscore.txt       # Saved high score
+`-- README.md
 ```
-Assets_EndTermProj/
-├── CMakeLists.txt          # Build configuration
-├── README.md               # This file
-├── src/
-│   └── main.cpp           # Main game code
-├── Assets/
-│   ├── Bird.png           # Bird sprite
-│   ├── Pipes.png          # Pipe obstacles
-│   ├── RedCar1.png        # Car obstacles
-│   ├── RedCar2.png
-│   ├── WhiteCar.png
-│   ├── YellowCar1.png
-│   ├── YellowCar2.png
-│   └── YellowCar3.png
-├── highscore.txt          # High score storage
-└── build/                 # Build output directory
-```
-
-## Dependencies
-
-- **SFML 2.6.0+** - Automatically fetched via CMake FetchContent
-
-## Game Mechanics
-
-### Scoring
-- Survive each obstacle to increase your score
-- Your best score is automatically saved to `highscore.txt`
-- Challenge yourself to beat your high score!
-
-### Difficulty
-- Obstacles appear at increasing speeds
-- Various car and pipe combinations create different challenges
-- Precise timing and reflexes required
 
 ## Troubleshooting
 
-**Build fails with missing SFML**
-- Ensure internet connection (SFML is downloaded during build)
-- Check CMake version is 3.10 or higher
-- Delete `build/` folder and try again
+- If SFML fails to download, check your internet connection and rerun CMake.
+- If assets are missing, keep the `Assets/` folder beside the executable or run from the expected project path.
+- If the build folder becomes inconsistent, delete `build/` and configure again.
 
-**Game window doesn't appear**
-- Ensure all Asset files are in the `Assets/` folder
-- Check console for error messages
-- Verify your graphics drivers are up to date
+## Status
 
-## Development
-
-Built with:
-- **Language**: C++17
-- **Graphics**: SFML (Simple and Fast Multimedia Library)
-- **Build System**: CMake
-
-## License
-
-This project is for educational purposes. Flappy Bird is a trademark of Gears for Breakfast.
-
-## Credits
-
-- Sprite assets used for educational demonstration
-- SFML Library: https://www.sfml-dev.org/
-
-## Author
-
-Created as an end-of-term project.
-
----
-
-**Enjoy the game and have fun beating your high score!** 🎮
+Educational desktop game project built to practice C++ programming, SFML graphics, collision logic, and game state management.
